@@ -925,5 +925,77 @@
   "lng": 5.2529,
   "town": "Bertrix",
   "prov": "lx"
+ },
+ "|saint-gilles": {
+  "lat": 50.825,
+  "lng": 4.3455,
+  "town": "Saint-Gilles - Sint-Gillis",
+  "prov": "autre"
+ },
+ "|berchem-sainte-agathe": {
+  "lat": 50.8649,
+  "lng": 4.2947,
+  "town": "Berchem-Sainte-Agathe - Sint-Agatha-Berchem",
+  "prov": "autre"
+ },
+ "|nivelles": {
+  "lat": 50.5977,
+  "lng": 4.3236,
+  "town": "Nivelles",
+  "prov": "autre"
+ },
+ "|hantes-wihéries": {
+  "lat": 50.3058,
+  "lng": 4.1784,
+  "town": "Hantes-Wihéries",
+  "prov": "autre"
+ },
+ "|dampremy": {
+  "lat": 50.4165,
+  "lng": 4.4287,
+  "town": "Charleroi",
+  "prov": "autre"
+ },
+ "|froyennes": {
+  "lat": 50.6212,
+  "lng": 3.3543,
+  "town": "Froyennes",
+  "prov": "autre"
+ },
+ "|waterloo": {
+  "lat": 50.7175,
+  "lng": 4.3978,
+  "town": "Waterloo",
+  "prov": "autre"
+ },
+ "|wavre": {
+  "lat": 50.717,
+  "lng": 4.6104,
+  "town": "Wavre",
+  "prov": "autre"
+ },
+ "|wépion": {
+  "lat": 50.4213,
+  "lng": 4.8634,
+  "town": "Wépion",
+  "prov": "autre"
+ },
+ "|rixensart": {
+  "lat": 50.7123,
+  "lng": 4.5216,
+  "town": "Rixensart",
+  "prov": "autre"
+ },
+ "|braine-l'alleud": {
+  "lat": 50.6829,
+  "lng": 4.3693,
+  "town": "Braine-l'Alleud",
+  "prov": "autre"
+ },
+ "|spy": {
+  "lat": 50.4812,
+  "lng": 4.7027,
+  "town": "Spy",
+  "prov": "autre"
  }
 }
