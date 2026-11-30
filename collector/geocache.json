@@ -997,5 +997,65 @@
   "lng": 4.7027,
   "town": "Spy",
   "prov": "autre"
+ },
+ "|bas-oha": {
+  "lat": 50.5232,
+  "lng": 5.1922,
+  "town": "Wanze",
+  "prov": "lg"
+ },
+ "|lorcé": {
+  "lat": 50.4161,
+  "lng": 5.736,
+  "town": "Lorcé",
+  "prov": "lg"
+ },
+ "|saint-georges-sur-meuse": {
+  "lat": 50.6001,
+  "lng": 5.3584,
+  "town": "Saint-Georges-sur-Meuse",
+  "prov": "lg"
+ },
+ "|visé": {
+  "lat": 50.7348,
+  "lng": 5.6936,
+  "town": "Visé",
+  "prov": "lg"
+ },
+ "|martelange": {
+  "lat": 49.8149,
+  "lng": 5.7268,
+  "town": "Martelange",
+  "prov": "lx"
+ },
+ "|erezee": {
+  "lat": 50.2945,
+  "lng": 5.5427,
+  "town": "Érezée",
+  "prov": "lx"
+ },
+ "|gembes": {
+  "lat": 50.0023,
+  "lng": 5.069,
+  "town": "Daverdisse",
+  "prov": "lx"
+ },
+ "|virton": {
+  "lat": 49.5677,
+  "lng": 5.533,
+  "town": "Virton",
+  "prov": "lx"
+ },
+ "|athus": {
+  "lat": 49.5615,
+  "lng": 5.8307,
+  "town": "Athus",
+  "prov": "lx"
+ },
+ "6674|langlire": {
+  "lat": 50.23,
+  "lng": 5.8436,
+  "town": "Langlire",
+  "prov": "lx"
  }
 }
