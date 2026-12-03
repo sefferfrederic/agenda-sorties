@@ -1057,5 +1057,11 @@
   "lng": 5.8436,
   "town": "Langlire",
   "prov": "lx"
+ },
+ "|sainte-ode": {
+  "lat": 50.0167,
+  "lng": 5.5595,
+  "town": "Sainte-Ode",
+  "prov": "lx"
  }
 }
