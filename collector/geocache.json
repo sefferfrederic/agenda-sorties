@@ -1063,5 +1063,35 @@
   "lng": 5.5595,
   "town": "Sainte-Ode",
   "prov": "lx"
+ },
+ "|hollogne-sur-geer": {
+  "lat": 50.6769,
+  "lng": 5.2043,
+  "town": "Hollogne-sur-Geer",
+  "prov": "lg"
+ },
+ "|comblain-au-pont": {
+  "lat": 50.4757,
+  "lng": 5.5748,
+  "town": "Comblain-au-Pont",
+  "prov": "lg"
+ },
+ "|charneux": {
+  "lat": 50.6691,
+  "lng": 5.8048,
+  "town": "Charneux",
+  "prov": "lg"
+ },
+ "|engis": {
+  "lat": 50.5626,
+  "lng": 5.3882,
+  "town": "Engis",
+  "prov": "lg"
+ },
+ "|amay": {
+  "lat": 50.554,
+  "lng": 5.3054,
+  "town": "Amay",
+  "prov": "lg"
  }
 }
