@@ -1093,5 +1093,23 @@
   "lng": 5.3054,
   "town": "Amay",
   "prov": "lg"
+ },
+ "|alleur": {
+  "lat": 50.6813,
+  "lng": 5.5074,
+  "town": "Ans",
+  "prov": "lg"
+ },
+ "|nandrin": {
+  "lat": 50.5162,
+  "lng": 5.3993,
+  "town": "Nandrin",
+  "prov": "lg"
+ },
+ "1410|waterloo": {
+  "lat": 50.7098,
+  "lng": 4.4036,
+  "town": "Waterloo",
+  "prov": "autre"
  }
 }
