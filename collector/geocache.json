@@ -1111,5 +1111,17 @@
   "lng": 4.4036,
   "town": "Waterloo",
   "prov": "autre"
+ },
+ "|corbion": {
+  "lat": 49.7975,
+  "lng": 5.0087,
+  "town": "Corbion",
+  "prov": "lx"
+ },
+ "|leglise": {
+  "lat": 49.8001,
+  "lng": 5.5382,
+  "town": "Léglise",
+  "prov": "lx"
  }
 }
