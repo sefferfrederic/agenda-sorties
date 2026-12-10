@@ -1123,5 +1123,11 @@
   "lng": 5.5382,
   "town": "Léglise",
   "prov": "lx"
+ },
+ "|mons": {
+  "lat": 50.455,
+  "lng": 3.952,
+  "town": "Mons",
+  "prov": "autre"
  }
 }
