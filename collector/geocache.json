@@ -1129,5 +1129,11 @@
   "lng": 3.952,
   "town": "Mons",
   "prov": "autre"
+ },
+ "0373|": {
+  "lat": 50.8417,
+  "lng": 4.3582,
+  "town": "Bruxelles - Brussel",
+  "prov": "autre"
  }
 }
