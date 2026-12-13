@@ -1135,5 +1135,23 @@
   "lng": 4.3582,
   "town": "Bruxelles - Brussel",
   "prov": "autre"
+ },
+ "|angleur": {
+  "lat": 50.6131,
+  "lng": 5.5987,
+  "town": "Liège",
+  "prov": "lg"
+ },
+ "|ans": {
+  "lat": 50.6529,
+  "lng": 5.5406,
+  "town": "Ans",
+  "prov": "lg"
+ },
+ "|grivegnée": {
+  "lat": 50.6193,
+  "lng": 5.6048,
+  "town": "Grivegnée",
+  "prov": "lg"
  }
 }
