@@ -1153,5 +1153,11 @@
   "lng": 5.6048,
   "town": "Grivegnée",
   "prov": "lg"
+ },
+ "7700|mouscron": {
+  "lat": 50.7429,
+  "lng": 3.2234,
+  "town": "Mouscron",
+  "prov": "autre"
  }
 }
