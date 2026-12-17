@@ -1159,5 +1159,23 @@
   "lng": 3.2234,
   "town": "Mouscron",
   "prov": "autre"
+ },
+ "|erezée": {
+  "lat": 50.2945,
+  "lng": 5.5427,
+  "town": "Érezée",
+  "prov": "lx"
+ },
+ "|léglise": {
+  "lat": 49.8001,
+  "lng": 5.5382,
+  "town": "Léglise",
+  "prov": "lx"
+ },
+ "|messancy": {
+  "lat": 49.595,
+  "lng": 5.8146,
+  "town": "Messancy",
+  "prov": "lx"
  }
 }
