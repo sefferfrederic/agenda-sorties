@@ -1177,5 +1177,17 @@
   "lng": 5.8146,
   "town": "Messancy",
   "prov": "lx"
+ },
+ "|mouscron": {
+  "lat": 50.7437,
+  "lng": 3.2143,
+  "town": "Mouscron",
+  "prov": "autre"
+ },
+ "|quaregnon": {
+  "lat": 50.4422,
+  "lng": 3.8637,
+  "town": "Quaregnon",
+  "prov": "autre"
  }
 }
