@@ -1189,5 +1189,11 @@
   "lng": 3.8637,
   "town": "Quaregnon",
   "prov": "autre"
+ },
+ "|etalle": {
+  "lat": 49.6729,
+  "lng": 5.5984,
+  "town": "Étalle",
+  "prov": "lx"
  }
 }
