@@ -1195,5 +1195,11 @@
   "lng": 5.5984,
   "town": "Étalle",
   "prov": "lx"
+ },
+ "6500|beaumont": {
+  "lat": 50.2224,
+  "lng": 4.2561,
+  "town": "Beaumont",
+  "prov": "autre"
  }
 }
