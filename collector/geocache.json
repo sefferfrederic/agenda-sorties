@@ -1201,5 +1201,113 @@
   "lng": 4.2561,
   "town": "Beaumont",
   "prov": "autre"
+ },
+ "|manhay": {
+  "lat": 50.2931,
+  "lng": 5.6761,
+  "town": "Manhay",
+  "prov": "lx"
+ },
+ "6700|heinsch": {
+  "lat": 49.6773,
+  "lng": 5.7686,
+  "town": "Heinsch",
+  "prov": "lx"
+ },
+ "6990|hotton": {
+  "lat": 50.2674,
+  "lng": 5.4328,
+  "town": "Hotton",
+  "prov": "lx"
+ },
+ "6940|barvaux-sur-ourthe": {
+  "lat": 50.356,
+  "lng": 5.494,
+  "town": "Bohon",
+  "prov": "lx"
+ },
+ "6769|meix-devant-virton": {
+  "lat": 49.6037,
+  "lng": 5.4699,
+  "town": "Meix-devant-Virton",
+  "prov": "lx"
+ },
+ "6950|nassogne": {
+  "lat": 50.1387,
+  "lng": 5.3635,
+  "town": "Nassogne",
+  "prov": "lx"
+ },
+ "6640|sibret": {
+  "miss": true
+ },
+ "6717|heinstert": {
+  "miss": true
+ },
+ "6980|la roche-en-ardenne": {
+  "lat": 50.1726,
+  "lng": 5.5543,
+  "town": "Beausaint",
+  "prov": "lx"
+ },
+ "6762|saint-mard": {
+  "lat": 49.5413,
+  "lng": 5.5304,
+  "town": "Virton",
+  "prov": "lx"
+ },
+ "6630|martelange": {
+  "lat": 49.8111,
+  "lng": 5.7248,
+  "town": "Martelange",
+  "prov": "lx"
+ },
+ "6900|marche-en-famenne": {
+  "lat": 50.2093,
+  "lng": 5.3436,
+  "town": "Marche-en-Famenne",
+  "prov": "lx"
+ },
+ "6660|houffalize": {
+  "lat": 50.1478,
+  "lng": 5.7111,
+  "town": "Houffalize",
+  "prov": "lx"
+ },
+ "6717|attert": {
+  "lat": 49.7455,
+  "lng": 5.7575,
+  "town": "Attert",
+  "prov": "lx"
+ },
+ "6780|messancy": {
+  "lat": 49.617,
+  "lng": 5.8183,
+  "town": "Hondelange",
+  "prov": "lx"
+ },
+ "6832|bouillon": {
+  "lat": 49.8195,
+  "lng": 5.0722,
+  "town": "Sensenruth",
+  "prov": "lx"
+ },
+ "4670|blegny": {
+  "lat": 50.6829,
+  "lng": 5.734,
+  "town": "Mortier",
+  "prov": "lg"
+ },
+ "4970|stavelot": {
+  "lat": 50.4165,
+  "lng": 5.958,
+  "town": "Stavelot",
+  "prov": "lg"
+ },
+ "6960|manhay": {
+  "lat": 50.289,
+  "lng": 5.6627,
+  "town": "Grandmenil",
+  "prov": "lx"
  }
 }
